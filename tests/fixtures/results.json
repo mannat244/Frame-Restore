@@ -1,0 +1,14 @@
+{
+  "halo": {
+    "degraded_mae": 46.393522567649946,
+    "restored_mae": 32.80026150026945
+  },
+  "core": {
+    "degraded_mae": 8.431922723091077,
+    "restored_mae": 8.20392517632628
+  },
+  "far": {
+    "degraded_mae": 23.001708606147158,
+    "restored_mae": 20.724272620436544
+  }
+}

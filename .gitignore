@@ -1,0 +1,11 @@
+node_modules/
+src/lake.jpg
+__pycache__/
+*.mp4
+*.webm
+!src/rain.webm
+!tests/fixtures/motion.mp4
+!tests/fixtures/cut.mp4
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "black_background_mae_before": 66.86410404624277,
+  "black_background_mae_after": 17.096242774566473,
+  "text_core_mae": 0.13254545454545455,
+  "unseen_scene_mae_before": 13.056232638888888,
+  "unseen_scene_mae_after": 0.5505121527777778
+}

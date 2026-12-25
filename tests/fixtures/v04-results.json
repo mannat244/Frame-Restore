@@ -1,0 +1,10 @@
+{
+  "shadow_contrast_input": 22.0,
+  "shadow_contrast_without_guard": 6.0,
+  "shadow_contrast_with_guard": 22.0,
+  "actual_halo_mae_before": 46.393522567649946,
+  "actual_halo_mae_after": 34.78089634518036,
+  "actual_core_mae_before": 8.431922723091077,
+  "actual_core_mae_after": 8.20392517632628,
+  "bounded_cubic_scaling": true
+}

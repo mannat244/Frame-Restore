@@ -1,0 +1,19 @@
+{
+  "browser": "159.0.8154.113",
+  "start": {
+    "t": 3.540054,
+    "total": 89,
+    "dropped": 0,
+    "stats": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\nSource: 1920×1080\nRender callbacks: 85 · 24.1/s\nOutput: 1920×1080 backing pixels · DPR 1\nIntermediate: 16-bit float · Scaling: fidelity\nDecoder frames: 88 · dropped: 0\nCPU submit p95: 4.10 ms\nGPU render sample: 0.59 ms\nTier: balanced\nLive samples: 17 · buffered · scan: 0\nShadow gain: 0.95 · highlight cut: 0.00\nFloor: 0.0000 · halo: 0.000 · dehaze: 0.000\nReference: none · scale 0.00\nScene: Dark scene\nTitle background correction: inactive"
+  },
+  "end": {
+    "t": 63.549741,
+    "total": 1529,
+    "dropped": 0,
+    "stats": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 Laptop GPU (0x000025A2) Direct3D11 vs_5_0 ps_5_0, D3D11)\nSource: 1920×1080\nRender callbacks: 1525 · 23.9/s\nOutput: 1920×1080 backing pixels · DPR 1\nIntermediate: 16-bit float · Scaling: fidelity\nDecoder frames: 1528 · dropped: 0\nCPU submit p95: 3.30 ms\nGPU render sample: 2.30 ms\nTier: balanced\nLive samples: 305 · buffered · scan: 0\nShadow gain: 0.00 · highlight cut: 0.21\nFloor: 0.0009 · halo: 0.001 · dehaze: 0.012\nReference: none · scale 0.00\nScene: Bright scene\nTitle background correction: inactive"
+  },
+  "frames": 1440,
+  "dropped": 0,
+  "percent": 0,
+  "errors": []
+}

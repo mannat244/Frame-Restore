@@ -1,0 +1,22 @@
+{
+  "name": "frame-restore",
+  "version": "0.8.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "dev": "node scripts/serve.cjs",
+    "test:browser": "node scripts/build.cjs && node tests/picture.cjs && node tests/transitions.cjs && node tests/browser.cjs && node tests/profile-browser.cjs && node tests/landing.cjs",
+    "screenshots": "node scripts/build.cjs && node scripts/screenshots.cjs",
+    "test:scan": "node tests/playback.cjs tests/fixtures/long.mp4 --scan",
+    "test:playback": "node tests/playback.cjs tests/fixtures/fullhd.mp4 docs/v080-playback.json"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.1",
+    "prettier": "^3.6.2"
+  }
+}
